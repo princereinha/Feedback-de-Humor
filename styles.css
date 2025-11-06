@@ -1,0 +1,44 @@
+* {
+  font-family: sans-serif;
+}
+
+body {
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(246, 250, 253);
+}
+
+main {
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+}
+
+div {
+  display: block;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  background-color: white;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  font-size: 16px;
+  border-radius: 30px;
+}
+
+select {
+  padding: 10px;
+  border-radius: 30px;
+  font-size: 16px;
+}
+
+p {
+  font-size: 20px;
+}/*# sourceMappingURL=styles.css.map */
